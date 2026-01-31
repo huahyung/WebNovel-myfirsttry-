@@ -1,0 +1,2 @@
+import"./index-DxK8IddY.js";import"https://cdn-app.giga.chat/misc/0.0.0/assets/gigachat-web/contracts-CeE835Cr.js";import"https://cdn-app.giga.chat/misc/0.0.0/assets/gigachat-web/vendor_shared-DBS2U6D0.js";try{let e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:typeof self<"u"?self:{},n=new e.Error().stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="431f65be-6a1f-4e5f-9122-788431c7c2b9",e._sentryDebugIdIdentifier="sentry-dbid-431f65be-6a1f-4e5f-9122-788431c7c2b9")}catch{}
+//# sourceMappingURL=dark-D4RA4GuA.js.map
